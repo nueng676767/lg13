@@ -1,0 +1,24 @@
+plugins { id 'com.android.application' version '9.5.0' }
+
+android {
+    namespace 'com.liquidisland.two'
+    compileSdk 37
+
+    defaultConfig {
+        applicationId 'com.liquidisland.two'
+        minSdk 31
+        targetSdk 34
+        versionCode 15
+        versionName "13.2"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
+    }
+}
+
+dependencies {
+    implementation 'com.qmdeve.liquidglass:core:1.1.0'
+    compileOnly 'de.robv.android.xposed:api:82'
+}

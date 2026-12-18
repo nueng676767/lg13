@@ -1,0 +1,10 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+<uses-sdk tools:overrideLibrary="com.qmdeve.liquidglass"/>
+<queries><intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent></queries>
+<application android:label="lg13" android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen">
+<meta-data android:name="xposedmodule" android:value="true"/>
+<meta-data android:name="xposeddescription" android:value="กระจกเหลวสำหรับ Dynamic Bar"/>
+<meta-data android:name="xposedminversion" android:value="93"/>
+<meta-data android:name="xposedscope" android:resource="@array/scope"/>
+<activity android:name=".MainActivity" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+</application></manifest>
